@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# Build artefacts
+build/
+*.exe
+*.spec
+
+# Secrets / local
+.env
+.env.local
+.env.*.local
+.llm_cache.json
+.report_profiles.json
+reportbuilder_error.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
